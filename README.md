@@ -1,0 +1,2 @@
+# smart_food_distribution_admin_panel
+admin folder
